@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="player_blue">#1E90FF</color>
+    <color name="player_red">#DC143C</color>
+    <color name="confirm_green">#00994D</color>
+</resources>
